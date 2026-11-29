@@ -43,14 +43,14 @@ Após o download em sua máquina os passos anteriores são o suficiente para que
 * Somente estático não é necessário nenhuma fonte externa.
 * Codificado com as linguagens HTML,CSS e JAVASCRIPT.
 
-## Observações
+## 👁️‍🗨️ Observações
 * Neste projeto, foi utilizado manipulação do DOM , laços de repetição, carregamento preload para obter ações da necessidade do usuário;
 
 * Aprendi muito com a utilização de eventos de clik, no Java script captando ações em elementos html.
 
 * Foi fundamental para intender a integração da camada estrutural, camada de apresentação e a camada de comportamento.
 
-## Objetivo
+## 🎯 Objetivo
 
 * O que preciso fazer? - quando clicar no botão de opçãp na página home, o usuário é levado a opção desejada.
 
