@@ -1,4 +1,4 @@
-# [DIARISTA PROFISSIONAL]
+# DIARISTA PROFISSIONAL
 
 Este projeto tem como objetivo servir como aplicação dentro de um site com o propósito de apresentar as habilidades, experiências, disponibilidades bem como as características e perfil profissional de uma pessoa. Tendo partes de aplicação para planos, pedido de serviços, combinados , demonstração de experiência e amostra do antes e do depois.  
 <img src="assets/design/Desktop/04-servicos-desktop.jpeg" alt="Avatar da diarista" width="800px">
@@ -14,7 +14,7 @@ Obs: Certifique-se de estar no diretório que deseja instalar o projeto;</li>
 </ol>
 
 
-### 📋 Pré-requisitos [DIGA O QUE É PRECISO OU INDISPENÁVEL PARA O PROJETO FUNCIONAR]
+### 📋 Pré-requisitos
 
 Como pré requisito , faz-se necessário somente ter um navegador de sua preferência instalado.
 

@@ -27,6 +27,8 @@ PRIMEIRRA PARTE
 
 =================================================================================SEGUNDA PARTE =====================DIAS DE 1 A 2 DO PROJETO================================================
 
+<body>
+
 <!-- ===== TELA 1: INÍCIO ===== -->
 
 <section class="screen active" id="tela-inicio">
