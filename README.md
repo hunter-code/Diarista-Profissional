@@ -1,4 +1,4 @@
-# [DIARISTA PROFISSIONAL]
+# DIARISTA PROFISSIONAL
 
 Este projeto tem como objetivo servir como aplicação dentro de um site com o propósito de apresentar as habilidades, experiências, disponibilidades bem como as características e perfil profissional de uma pessoa. Tendo partes de aplicação para planos, pedido de serviços, combinados , demonstração de experiência e amostra do antes e do depois.  
 <img src="assets/design/Desktop/04-servicos-desktop.jpeg" alt="Avatar da diarista" width="800px">
@@ -14,7 +14,7 @@ Obs: Certifique-se de estar no diretório que deseja instalar o projeto;</li>
 </ol>
 
 
-### 📋 Pré-requisitos [DIGA O QUE É PRECISO OU INDISPENÁVEL PARA O PROJETO FUNCIONAR]
+### 📋 Pré-requisitos
 
 Como pré requisito , faz-se necessário somente ter um navegador de sua preferência instalado.
 
@@ -43,14 +43,14 @@ Após o download em sua máquina os passos anteriores são o suficiente para que
 * Somente estático não é necessário nenhuma fonte externa.
 * Codificado com as linguagens HTML,CSS e JAVASCRIPT.
 
-## Observações
+## 👁️‍🗨️ Observações
 * Neste projeto, foi utilizado manipulação do DOM , laços de repetição, carregamento preload para obter ações da necessidade do usuário;
 
 * Aprendi muito com a utilização de eventos de clik, no Java script captando ações em elementos html.
 
 * Foi fundamental para intender a integração da camada estrutural, camada de apresentação e a camada de comportamento.
 
-## Objetivo
+## 🎯 Objetivo
 
 * O que preciso fazer? - quando clicar no botão de opçãp na página home, o usuário é levado a opção desejada.
 
