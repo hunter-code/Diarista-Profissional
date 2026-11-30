@@ -1,0 +1,183 @@
+.screen {
+  display: none;
+}
+
+h1 {
+  color:#fff;
+  text-align: left;
+  margin-left:60px;
+}
+
+p {
+  color: #fff;
+   margin-left:60px;
+
+}
+
+.screen.active {
+  display: block;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  background: black;
+  color: #111;
+}
+
+.screen {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.card-black {
+  background: #1a1a1e;
+  color: #fff;
+  border-radius: 24px;
+  padding: 32px;
+}
+
+.two-col {
+  display: flex;
+  gap: 40px;
+}
+
+.col-left {
+  flex: 1;
+}
+.col-right {
+  flex: 1.2;
+}
+
+.center {
+  text-align: center;
+}
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 16px;
+  background: #ddd;
+}
+
+.profile-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.profile-img.big {
+  width: 220px;
+  height: 220px;
+}
+
+.teal {
+  color: #5ec8c0;
+  margin: 8px 0;
+}
+
+.badges {
+  display: flex;
+  gap: 2px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+
+.badges span {
+  background: #2d2d2d;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  margin-left: 40px;
+}
+
+.btn-pink {
+  background: #fff;
+  color: black;
+  border: 0;
+  padding: 14px 28px;
+  border-radius: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 120%;
+  margin-top: 16px;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+h3 {
+  margin: 22px 0 10px;
+}
+
+\* HOME \*/ .home-card {
+  background: #1a1a1e;
+  color: #fff;
+  border-radius: 24px;
+  display: flex;
+  overflow: hidden;
+}
+
+.home-left {
+  flex: 1;
+  padding: 32px;
+  position: fixed;
+  left: 0;
+}
+
+.home-right {
+  flex: 1.2;
+  position: fixed;
+  right: 0;
+  top: 40%;
+  transform: translateY(-50%);
+  padding: 32px;
+  width:54%;
+}
+
+
+.menu-item {
+  background: #2a2a2f;
+  color: #fff;
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.rating-box {
+  background: #2a2a2f;
+  color: #fff;
+  padding: 16px;
+  border-radius: 14px;
+  margin-top: 16px;
+}
+
+.rating-box p{
+  text-align:left;
+  margin: 0;
+
+}
