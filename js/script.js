@@ -32,7 +32,7 @@ function irPara(idTela){
 }
 // Para quando clicar em selecionar serviços===============================================================================
 function selecionarServico(servico){
-document.getElementById('servico-escolhido').innerText = "✅ Voceê escolheu :  " + servico;
+document.getElementById('servico-escolhido').innerText = "✅ Você escolheu :  " + servico;
 setTimeout(()=> irPara('tela-precos'),800);
 
 }
