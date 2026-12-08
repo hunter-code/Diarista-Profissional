@@ -1,4 +1,4 @@
-// LOAD 2 SEGUNDOS PARA PÁGINA PRE-LOAD ==================================================================================
+// ===========================LOAD 2 SEGUNDOS PARA PÁGINA PRE-LOAD =======================================================
 
 window.addEventListener('load', () => {
 
@@ -12,7 +12,7 @@ window.addEventListener('load', () => {
 
 });
 
-//Para trocar minha tela =================================================================================================
+//[1] ===========================Para trocar minha tela====================================================================
 
 function irPara(idTela){
     //Para esconder todas as telas  escohidas(clicadas)
@@ -30,9 +30,19 @@ function irPara(idTela){
      });
 
 }
-// Para quando clicar em selecionar serviços===============================================================================
+//[2] ==========================Para quando clicar em selecionar serviços===============================================
 function selecionarServico(servico){
 document.getElementById('servico-escolhido').innerText = "✅ Você escolheu :  " + servico;
 setTimeout(()=> irPara('tela-precos'),800);
 
 }
+
+//[3] ==========================Para quando clicar em selecionar planos===============================================
+
+function escolherPlano(plano){
+
+    alert('Você escolheu o plano  ' + plano + '! Agora vamos para as regras combinadas.');
+
+    irPara('tela-regras');
+}
+
