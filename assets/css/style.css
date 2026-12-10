@@ -1,77 +1,89 @@
 /* =====================================INÍCIO DO CSS PRE-LOAD========================================================== */
 
+#preload {
+  position: fixed;
+  inset: 0;
 
-#preload{
+  background: #fadadd;
+  color: #fff;
 
-position:fixed; inset:0;
+  display: flex;
+  flex-direction: column;
 
-background:#fadadd; color:#fff;
+  align-items: center;
+  justify-content: center;
 
-display:flex; flex-direction:column;
-
-align-items:center; justify-content:center;
-
-gap:12px; z-index:9999;
-
+  gap: 12px;
+  z-index: 9999;
 }
 
-.loader{font-size:50px; animation: pula 0.8s infinite alternate}
+.loader {
+  font-size: 50px;
+  animation: pula 0.8s infinite alternate;
+}
 
-@keyframes pula{from{transform:translateY(0)} to{transform:translateY(-12px)}}
+@keyframes pula {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-12px);
+  }
+}
 
+.hidden {
+  display: none !important;
+}
 
-
-.hidden{display:none !important}
-
-#preload.hidden{display:none !important}
+#preload.hidden {
+  display: none !important;
+}
 
 .spinner-rosa {
-    width: 35px;
-    height: 35px;
-    flex-shrink: 0;
-    border: 4px solid rgba(216, 27, 96, 0.2); /* Círculo base em rosa transparente */
-    border-top-color: #d81b60; /* Parte que gira em rosa forte */
-    border-radius: 50%; /* Deixa redondo */
-    margin: 90px auto; /* Espaçamento acima/abaixo e centralização */
-    margin-top: -110px;
-    animation: girar 1s linear infinite; /* Faz girar sem parar */
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  border: 4px solid rgba(216, 27, 96, 0.2); /* Círculo base em rosa transparente */
+  border-top-color: #d81b60; /* Parte que gira em rosa forte */
+  border-radius: 50%; /* Deixa redondo */
+  margin: 90px auto; /* Espaçamento acima/abaixo e centralização */
+  margin-top: -110px;
+  animation: girar 1s linear infinite; /* Faz girar sem parar */
 }
 
 @keyframes girar {
-    0% {
-        transform: rotate(0deg);
-    }
-    100% {
-        transform: rotate(360deg);
-    }
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
-.pre-load-img{
-    height: 100vh;
+.pre-load-img {
+  height: 100vh;
 }
 
-.loader-p{
-    margin-bottom:150px;
-    color: #d81b60;
-} 
+.loader-p {
+  margin-bottom: 150px;
+  color: #d81b60;
+}
 
 /* ========================================FIM DO CSS PRE-LOAD========================================================== */
-
 
 .screen {
   display: none;
 }
 
 h1 {
-  color:#fff;
+  color: #fff;
   text-align: left;
-  margin-left:60px;
+  margin-left: 235px;
 }
 
 p {
   color: #fff;
-  margin-left:60px;
-
+  margin-left: 60px;
 }
 
 .screen.active {
@@ -90,6 +102,26 @@ body {
   font-weight: 400;
   background: black;
   color: #111;
+}
+
+.screen#tela-quem-sou {
+  background-color: #fadadd; /* suas propriedades */
+}
+
+.screen#tela-servicos {
+  background-color: #fadadd; /* suas propriedades */
+}
+
+.screen#tela-trabalhos {
+  background-color: #fadadd; /* suas propriedades */
+}
+
+.screen#tela-precos {
+  background-color: #fadadd; /* suas propriedades */
+}
+
+.screen#tela-regras {
+  background-color: #fadadd; /* suas propriedades */
 }
 
 .screen {
@@ -130,24 +162,43 @@ body {
   width: 180px;
   height: 180px;
   border-radius: 50%;
+  object-position: center;
+  object-fit: cover;
   overflow: hidden;
   margin: 0 auto 16px;
   background: #ddd;
+  
 }
 
 .profile-img img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  
 }
 .profile-img.big {
   width: 220px;
   height: 220px;
+  margin: 0 auto 16px;
+  
+}
+
+.profile-img{
+  margin-left: 245px;
+  width: 250px;
+  height: 250px;
 }
 
 .teal {
   color: #5ec8c0;
   margin: 8px 0;
+}
+
+//.tel,img {
+//  width:30px;
+//  height: 30px;
+//  margin-right: 8px;
+  
 }
 
 .badges {
@@ -204,7 +255,10 @@ h3 {
   flex: 1;
   padding: 32px;
   position: fixed;
-  left: 0;
+  margin-top: 2%;
+  left: 0%;
+  width: 40%;
+  
 }
 
 .home-right {
@@ -214,9 +268,8 @@ h3 {
   top: 40%;
   transform: translateY(-50%);
   padding: 32px;
-  width:54%;
+  width: 50%;
 }
-
 
 .menu-item {
   background: #2a2a2f;
@@ -226,6 +279,11 @@ h3 {
   margin-bottom: 10px;
   display: flex;
   justify-content: space-between;
+  
+}
+.menu-item:hover {
+  background: #FF6B9D;
+  cursor: pointer;
 }
 
 .rating-box {
@@ -236,8 +294,121 @@ h3 {
   margin-top: 16px;
 }
 
-.rating-box p{
-  text-align:left;
+.rating-box p {
+  text-align: left;
   margin: 0;
+}
 
+.price-card ul {
+  list-style: none;
+  text-align: left;
+  margin: 14px 0;
+}
+
+.price-card button {
+  background: #fff;
+  border: 0;
+  padding: 10px;
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.note {
+  text-align: center;
+  margin-top: 18px;
+  opacity: 0.8;
+}
+
+.rules-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.rule {
+  background: #2a2a2f;
+  padding: 18px;
+  border-radius: 14px;
+}
+
+.rules-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.rules-actions button {
+  width: auto;
+}
+
+.btn-pink.full {
+  width: 90%;
+  margin-left: 30px;
+  background-color: #fcebec;
+}
+
+.btn-pink:hover {
+   background: #FF6B9D;
+   cursor: pointer;
+}
+
+.btn-pink.full:hover {
+   background: #FF6B9D;
+   cursor: pointer;
+}
+.col-left center span {
+  text-align: left;
+  margin-left: 0;
+}
+
+.spec {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #fff;
+  background-color: #14496c;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.spec:hover {
+  background-color: #FF6B9D;
+  cursor: pointer;
+}
+.card-black two-col .col-right,
+p {
+  margin-left: 250px;
+}
+
+.col-right p {
+  margin-left: 0;
+}
+
+.topbar h2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  color: #2D2D2D;
+}
+
+.tags ,span{
+  display: inline;
+  gap: 2px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 14px 0;
+
+
+}
+
+.tags span {
+  background: #2d2d2d;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  margin-left: 6px;
+    
 }
