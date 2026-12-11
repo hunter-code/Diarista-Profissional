@@ -167,23 +167,20 @@ body {
   overflow: hidden;
   margin: 0 auto 16px;
   background: #ddd;
-  
 }
 
 .profile-img img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  
 }
 .profile-img.big {
   width: 220px;
   height: 220px;
   margin: 0 auto 16px;
-  
 }
 
-.profile-img{
+.profile-img {
   margin-left: 245px;
   width: 250px;
   height: 250px;
@@ -192,13 +189,6 @@ body {
 .teal {
   color: #5ec8c0;
   margin: 8px 0;
-}
-
-//.tel,img {
-//  width:30px;
-//  height: 30px;
-//  margin-right: 8px;
-  
 }
 
 .badges {
@@ -258,7 +248,6 @@ h3 {
   margin-top: 2%;
   left: 0%;
   width: 40%;
-  
 }
 
 .home-right {
@@ -279,10 +268,9 @@ h3 {
   margin-bottom: 10px;
   display: flex;
   justify-content: space-between;
-  
 }
 .menu-item:hover {
-  background: #FF6B9D;
+  background: #ff6b9d;
   cursor: pointer;
 }
 
@@ -350,13 +338,13 @@ h3 {
 }
 
 .btn-pink:hover {
-   background: #FF6B9D;
-   cursor: pointer;
+  background: #ff6b9d;
+  cursor: pointer;
 }
 
 .btn-pink.full:hover {
-   background: #FF6B9D;
-   cursor: pointer;
+  background: #ff6b9d;
+  cursor: pointer;
 }
 .col-left center span {
   text-align: left;
@@ -372,11 +360,10 @@ h3 {
   color: #fff;
   margin-bottom: 8px;
   transition: 0.3s ease;
-
 }
 
 .spec:hover {
-  background-color: #FF6B9D;
+  background-color: #ff6b9d;
   cursor: pointer;
 }
 .card-black two-col .col-right,
@@ -392,18 +379,17 @@ p {
   display: flex;
   flex-direction: row;
   justify-content: initial;
-  color: #2D2D2D;
+  color: #2d2d2d;
   margin-left: 100px;
 }
 
-.tags ,span{
+.tags,
+span {
   display: inline;
   gap: 2px;
   justify-content: center;
   flex-wrap: wrap;
   margin: 14px 0;
-
-
 }
 
 .tags span {
@@ -413,163 +399,163 @@ p {
   border-radius: 10px;
   font-size: 13px;
   margin-left: 6px;
-    
 }
 
-.spec{
-  background:#2E4A4A;
-  padding:12px;
-  border-radius:12px;
-  margin-bottom:8px}
-
-.tags{
-  display:flex;
-  gap:8px;
-  flex-wrap:wrap;
+.spec {
+  background: #2e4a4a;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 8px;
 }
 
-.tags span{
-  background:#2A2A2F;
-  padding:8px 10px;
-  border-radius:10px;
-  font-size:13px;
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
-.service{
-  background:#2A2A2F;
-  padding:16px;
-  border-radius:14px;
-  margin-bottom:12px;
+.tags span {
+  background: #2a2a2f;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 13px;
 }
 
-.service b , img{
+.service {
+  background: #2a2a2f;
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.service b,
+img {
   display: flex;
   align-items: center;
-  width:50px;
-  border-radius:50%;
-  font-size:16px;
-  color:#FADADD;
+  width: 50px;
+  border-radius: 50%;
+  font-size: 16px;
+  color: #fadadd;
 }
 
-.service span{
-  float:right;
-  color:#FADADD;
-  font-weight:bold;
+.service span {
+  float: right;
+  color: #fadadd;
+  font-weight: bold;
 }
-.service h3{
+.service h3 {
   margin-left: 15px;
-  font-size:14px;
-  color:#fff;
-  
+  font-size: 14px;
+  color: #fff;
 }
 
-.service button{
-  background:#FADADD;
-  border:0;
-  padding:8px 16px;
-  border-radius:10px;
-  margin-top:10px;
-  cursor:pointer;
+.service button {
+  background: #fadadd;
+  border: 0;
+  padding: 8px 16px;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: pointer;
 }
 
-
-.col-left,.profile-img {
+.col-left,
+.profile-img {
   margin-top: 90px;
   text-align: center;
   margin-left: 68px;
 }
 
-
-.grid-works{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:14px;
+.grid-works {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
 }
 
-.before-after{
-  background:#444;
-  height:120px;
-  border-radius:12px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
+.before-after {
+  background: #444;
+  height: 120px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.price-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr 1fr;
-  gap:16px;
+.price-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
 }
 
-.price-card{
-  background:#2A2A2F;
-  padding:22px;
-  border-radius:18px;
-  text-align:center;
-  position:relative;
+.price-card {
+  background: #2a2a2f;
+  padding: 22px;
+  border-radius: 18px;
+  text-align: center;
+  position: relative;
 }
 
-.price-card.popular{
-  border:2px solid #FADADD;
+.price-card.popular {
+  border: 2px solid #fadadd;
 }
 
-.pop{
-  background:#FADADD;
-  color:#111;
-  padding:4px 10px;
-  border-radius:20px;
-  font-size:11px;
-  font-weight:bold;
-  position:absolute;
-  top:-12px;
-  left:50%;
-  transform:translateX(-50%);
+.pop {
+  background: #fadadd;
+  color: #111;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
-.price{
-  font-size:28px;
-  margin:12px 0;
+.price {
+  font-size: 28px;
+  margin: 12px 0;
 }
 
-.price-card ul{
-  list-style:none;
-  text-align:left;
-  margin:14px 0;
+.price-card ul {
+  list-style: none;
+  text-align: left;
+  margin: 14px 0;
 }
 
-.price-card button{
-  background:#fff;
-  border:0;
-  padding:10px;
-  width:100%;
-  border-radius:10px;
-  cursor:pointer;
+.price-card button {
+  background: #fff;
+  border: 0;
+  padding: 10px;
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
 }
 
-.note{
-  text-align:center;
-  margin-top:18px;
-  opacity:.8;
+.note {
+  text-align: center;
+  margin-top: 18px;
+  opacity: 0.8;
 }
 
-.rules-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:14px;
+.rules-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
 }
 
-.rule{
-  background:#2A2A2F;
-  padding:18px;
-  border-radius:14px;
+.rule {
+  background: #2a2a2f;
+  padding: 18px;
+  border-radius: 14px;
 }
 
-.rules-actions{
-  display:flex;
-  gap:12px;
-  justify-content:center;
-  margin-top:20px;}
+.rules-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
 
-.rules-actions button{
-  width:auto;
+.rules-actions button {
+  width: auto;
 }
