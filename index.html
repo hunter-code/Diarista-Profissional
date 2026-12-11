@@ -34,86 +34,87 @@
 
 
     <section class="screen active" id="tela-inicio">
+      <div class="fundo" id="fundo-rosa">
+        <div class="home-card">
 
-      <div class="home-card">
+          <div class="home-left">
 
-        <div class="home-left">
+            <div class="profile-img">
+              <img src="assets/img/Vanessa-avatar-fundo-transparente.jpeg" alt="Vanessa do Carmo" />
+            </div>
 
-          <div class="profile-img">
-            <img src="assets/img/Vanessa-avatar-fundo-transparente.jpeg" alt="Vanessa do Carmo" />
+
+            <h1>Vanessa do Carmo</h1>
+
+
+            <p class="subtitle">
+              Profissional de Limpeza • Verificado <span>✓</span>
+            </p>
+
+
+            <div class="badges">
+              <span>★ 4.9</span>
+
+              <span>120+ Limpezas</span>
+
+              <span>🛡 100% Confiável</span>
+
+
+            </div>
+
+
+            <button class="btn-pink" onclick="irPara('tela-precos')">
+              Contratar agora
+            </button>
+
+
           </div>
 
 
-          <h1>Vanessa do Carmo</h1>
+          <div class="home-right">
+
+            <div class="menu-item" onclick="irPara('tela-quem-sou')">
+              <span>👤 Quem sou</span><i>›</i>
+            </div>
 
 
-          <p class="subtitle">
-            Profissional de Limpeza • Verificado <span>✓</span>
-          </p>
+            <div class="menu-item" onclick="irPara('tela-servicos')">
+              <span>🧹 Serviços</span><i>›</i>
+            </div>
 
 
-          <div class="badges">
-            <span>★ 4.9</span>
+            <div class="menu-item" onclick="irPara('tela-trabalhos')">
+              <span>🖼️ Meus Trabalhos</span><i>›</i>
+            </div>
 
-            <span>120+ Limpezas</span>
 
-            <span>🛡 100% Confiável</span>
+            <div class="menu-item" onclick="irPara('tela-precos')">
+              <span>💰 Preços</span><i>›</i>
+            </div>
+
+
+            <div class="menu-item" onclick="irPara('tela-regras')">
+              <span>📋 Regras Combinadas</span><i>›</i>
+            </div>
+
+
+            <div class="rating-box">
+
+              <p><b>4.9</b> ★★★★★</p>
+
+              <small>Baseado em 87 avaliações</small>
+
+
+              <div class="avatars">● ● ● <b>+120 clientes felizes</b></div>
+
+
+            </div>
 
 
           </div>
-
-
-          <button class="btn-pink" onclick="irPara('tela-precos')">
-            Contratar agora
-          </button>
 
 
         </div>
-
-
-        <div class="home-right">
-
-          <div class="menu-item" onclick="irPara('tela-quem-sou')">
-            <span>👤 Quem sou</span><i>›</i>
-          </div>
-
-
-          <div class="menu-item" onclick="irPara('tela-servicos')">
-            <span>🧹 Serviços</span><i>›</i>
-          </div>
-
-
-          <div class="menu-item" onclick="irPara('tela-trabalhos')">
-            <span>🖼️ Meus Trabalhos</span><i>›</i>
-          </div>
-
-
-          <div class="menu-item" onclick="irPara('tela-precos')">
-            <span>💰 Preços</span><i>›</i>
-          </div>
-
-
-          <div class="menu-item" onclick="irPara('tela-regras')">
-            <span>📋 Regras Combinadas</span><i>›</i>
-          </div>
-
-
-          <div class="rating-box">
-
-            <p><b>4.9</b> ★★★★★</p>
-
-            <small>Baseado em 87 avaliações</small>
-
-
-            <div class="avatars">● ● ● <b>+120 clientes felizes</b></div>
-
-
-          </div>
-
-
-        </div>
-
-
       </div>
     </section>
     <!-- =============================================================================================DIA
@@ -220,8 +221,9 @@
         <div class="col-left center">
 
           <div class="profile-img">
-            <img src="sua-foto.jpg" alt="Vanessa" />
+            <img src="assets/img/Vanessa-avatar-fundo-transparente.jpeg" alt="Vanessa" />
           </div>
+
 
 
           <h2>Vanessa do Carmo</h2>
@@ -240,11 +242,13 @@
 
         <div class="col-right">
 
-          <h3>Serviços disponíveis</h3>
+          <h2>Lista de Serviços</h2>
+
+          <br></br>
 
 
           <div class="service">
-            <b>🧹 Limpeza Residencial Completa</b><span>R$ 180,00</span>
+            <b><img src="assets/img/vassoura.jpeg" alt="limpeza"><h3>Faxina Completa</h3></b><span>R$ 180,00</span>
             <p>Limpeza completa de casa ou apartamento.</p>
             <button onclick="selecionarServico('Limpeza Residencial - R$180')">
               Selecionar
@@ -253,7 +257,7 @@
 
 
           <div class="service">
-            <b>🏢 Limpeza Comercial</b><span>R$ 250,00</span>
+            <b><img src="assets/img/capacete.jpeg" alt="capacete"><h3>Limpeza Pós Obra</h3></b><span>R$ 250,00</span>
             <p>Escritórios, consultórios e lojas.</p>
             <button onclick="selecionarServico('Limpeza Comercial - R$250')">
               Selecionar
@@ -262,7 +266,7 @@
 
 
           <div class="service">
-            <b>🪣 Limpeza Pós-Obra</b><span>R$ 350,00</span>
+            <b><img src="assets/img/ferro-de-passar.jpeg" alt="limpeza"><h3>Passadoria</h3></b><span>R$ 350,00</span>
             <p>Remoção de poeira e resíduos após reforma.</p>
             <button onclick="selecionarServico('Limpeza Pós-Obra - R$350')">
               Selecionar
@@ -271,7 +275,7 @@
 
 
           <div class="service">
-            <b>✨ Faxina Expressa</b><span>R$ 120,00</span>
+            <b><img src="assets/img/oraganizador.jpeg" alt="organizacao"><h3>Organização</h3></b><span>R$ 120,00</span>
             <p>Limpeza rápida e eficiente.</p>
             <button onclick="selecionarServico('Faxina Expressa - R$120')">
               Selecionar
@@ -501,7 +505,15 @@
 
   </div>
 
-<script src="js/script.js"></script>
+<<<<<<< HEAD
+<script src="assets/js/script.js"></script>
+=======
+<<<<<<< HEAD
+  <script src="assets/js/script.js"></script>
+=======
+<script src="assets/js/script.js"></script>
+>>>>>>> feature-washington
+>>>>>>> main
 
 </body>
 
